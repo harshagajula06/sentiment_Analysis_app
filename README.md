@@ -64,3 +64,17 @@ If you want next:
 - Convert to PDF for submission  
 
 Just tell me what you want next.
+## Output Screenshots
+
+### Sentiment Analysis Result
+![Output 1](Coutputs/Screenshot 2025-12-18 204127.png)
+
+### Another Example
+![Output 2](outputs/Screenshot 2025-12-18 204142.png)
+
+### Another Example
+![Output 3](outputs/Screenshot 2025-12-18 204218.png)
+
+### Another Example
+![Output 4](outputs/Screenshot 2025-12-18 204246.png)
+
