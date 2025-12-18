@@ -67,7 +67,7 @@ Just tell me what you want next.
 ## Output Screenshots
 
 ### Sentiment Analysis Result
-![Output 1](Coutputs/Screenshot 2025-12-18 204127.png)
+![Output 1]("C:\Users\gajul\OneDrive\Desktop\Sentiment_analysis_app\outputs\Screenshot 2025-12-18 204127.png")
 
 ### Another Example
 ![Output 2](outputs/Screenshot 2025-12-18 204142.png)
